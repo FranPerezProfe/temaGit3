@@ -8,8 +8,14 @@ public class Init {
 
 		while (i < 100) {
 
-			System.out.println(i);
+			System.out.println(i++);
 		}
+		
+		saluda2();
+	}
+	
+	private static void saluda2() {
+		System.out.println("Saludo 2");
 	}
 
 }
