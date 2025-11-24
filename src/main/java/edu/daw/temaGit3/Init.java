@@ -11,10 +11,18 @@ public class Init {
 			System.out.println(i++);
 		}
 		
+
 		saluda();
+		saluda2();
 	}
 	
 	private static void saluda() {
 		System.out.println("Saludo 1");
+
+		saluda2();
+	}
+	
+	private static void saluda2() {
+		System.out.println("Saludo 2");
 	}
 }
