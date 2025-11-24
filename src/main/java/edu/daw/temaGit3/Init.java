@@ -3,7 +3,9 @@ package edu.daw.temaGit3;
 public class Init {
 	
 	public static void main(String[] args) {
-		// Main vacío
+		for (int i = 0; i < 100; i++) {
+			System.out.println(i);
+		}
 	}
 
 }
